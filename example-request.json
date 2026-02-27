@@ -1,0 +1,22 @@
+{
+  "input": {
+    "workflow": {
+      "30": {
+        "inputs": {},
+        "class_type": "932f407c-4ab6-4cd4-8567-d338b0eb6e18",
+        "_meta": {
+          "title": "932f407c-4ab6-4cd4-8567-d338b0eb6e18"
+        }
+      },
+      "76": {
+        "inputs": {
+          "filename_prefix": "comfyui-airport-editorial"
+        },
+        "class_type": "SaveImage",
+        "_meta": {
+          "title": "SaveImage"
+        }
+      }
+    }
+  }
+}
